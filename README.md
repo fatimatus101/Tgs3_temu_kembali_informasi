@@ -4,7 +4,7 @@
 
 **Semantic Search dan Hybrid Search pada Korpus Berita Teknologi detikINET**
 
-[![Python](https://img.shields.io/badge/Python-3.12%2B-18181B?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-18181B?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-Prototipe%20Web-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![Model](https://img.shields.io/badge/Model-multilingual--e5--small-6D28D9?style=flat-square)](https://huggingface.co/intfloat/multilingual-e5-small)
 [![Korpus](https://img.shields.io/badge/Korpus-103%20Artikel-1D4ED8?style=flat-square)](https://inet.detik.com)
@@ -68,16 +68,6 @@ MAP menurut jenis query:
 | BM25 | 0.976 | 0.922 |
 | Semantic (`e5-small`) | 0.931 | 0.814 |
 | Hybrid (`RRF k=60`) | **0.980** | **0.949** |
-
-### Perbandingan metrik keseluruhan
-<p align="center">
-  <img src="assets/grafik_perbandingan.png" alt="Perbandingan P@5, R@5, MRR, dan MAP untuk TF-IDF, BM25, Semantic, dan Hybrid, serta MAP menurut jenis query" width="95%" />
-</p>
-
-### AP per query dan selisih Semantic dikurangi BM25
-<p align="center">
-  <img src="assets/grafik_per_query.png" alt="Heatmap AP tiap query untuk empat metode dan diagram batang selisih Semantic dikurangi BM25" width="95%" />
-</p>
 
 **Temuan utama:**
 - **Hybrid tertinggi secara keseluruhan** (MAP 0.969), tetapi selisihnya dengan BM25 hanya 0.012. Dengan 22 query, selisih sekecil ini belum cukup untuk menyebut Hybrid selalu lebih baik.
