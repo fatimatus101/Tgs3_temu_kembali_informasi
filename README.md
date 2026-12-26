@@ -10,7 +10,7 @@
 [![Korpus](https://img.shields.io/badge/Korpus-103%20Artikel-1D4ED8?style=flat-square)](https://inet.detik.com)
 [![Demo Web](https://img.shields.io/badge/Demo%20Web-Online-0D0D0D?style=flat-square)](https://berita-teknologi.streamlit.app)
 
-[Demo](https://berita-teknologi.streamlit.app) · [Ringkasan](#ringkasan) · [Pratinjau Antarmuka](#pratinjau-antarmuka) · [Evaluasi & Grafik](#evaluasi--grafik) · [Struktur Proyek](#struktur-proyek) · [Cara Menjalankan](#cara-menjalankan)
+[Demo](https://berita-teknologi.streamlit.app) · [Notebook Colab](https://colab.research.google.com/drive/1syaF8ehzgKO4o50Kf65MdBADEuYQgxlg?usp=sharing) · [Ringkasan](#ringkasan) · [Pratinjau Antarmuka](#pratinjau-antarmuka) · [Evaluasi & Grafik](#evaluasi--grafik) · [Struktur Proyek](#struktur-proyek) · [Cara Menjalankan](#cara-menjalankan)
 
 </div>
 
@@ -142,18 +142,7 @@ Prototipe dapat dibuka langsung tanpa instalasi di:
 Saat pertama kali dibuka, aplikasi mengunduh model e5-small (sekitar 470 MB), jadi halaman bisa butuh beberapa menit untuk siap.
 
 ### Prototipe Web Lokal
-Windows (PowerShell):
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-python -m streamlit run app.py
-```
-
-Linux atau macOS:
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
 pip install -r requirements.txt
 python -m streamlit run app.py
 ```
@@ -170,7 +159,9 @@ python run_semantic.py --stub                # uji alur tanpa model (bukan untuk
 ```
 
 ### Notebook Google Colab
-Unggah [`Tugas3_IR_Semantic_Search_dan_Hybrid_Search.ipynb`](Tugas3_IR_Semantic_Search_dan_Hybrid_Search.ipynb) ke [Google Colab](https://colab.research.google.com/), pilih **Runtime → Run all**, lalu unggah `dataset_crawling_ir.csv` dan `queries.csv` saat diminta. Notebook menjalankan prapemrosesan, keempat metode, evaluasi, dan dua grafik.
+Buka notebook langsung di Colab: **https://colab.research.google.com/drive/1syaF8ehzgKO4o50Kf65MdBADEuYQgxlg?usp=sharing**
+
+Berkas yang sama ada di repo ini: [`Tugas3_IR_Semantic_Search_dan_Hybrid_Search.ipynb`](Tugas3_IR_Semantic_Search_dan_Hybrid_Search.ipynb). Di Colab, pilih **Runtime → Run all**, lalu unggah `dataset_crawling_ir.csv` dan `queries.csv` saat diminta. Notebook menjalankan prapemrosesan, keempat metode, evaluasi, dan dua grafik.
 
 ---
 
@@ -188,9 +179,3 @@ Unggah [`Tugas3_IR_Semantic_Search_dan_Hybrid_Search.ipynb`](Tugas3_IR_Semantic_
 
 ---
 
-## Catatan Metodologis
-
-- Semantic Search menghitung **kedekatan vektor (cosine similarity)** dalam ruang embedding, bukan memahami makna seperti manusia.
-- Skor tiap metode berbeda skala, jadi hasil dibandingkan lewat urutannya, bukan angkanya.
-- Dataset asli Tugas 1 tidak pernah ditimpa. Satu baris ganda (D104 sama dengan D4) hanya dikeluarkan saat dimuat, sehingga koleksi menjadi 103 artikel.
-- Hak cipta artikel tetap milik detikINET, dan data hanya dipakai untuk tugas kuliah.
