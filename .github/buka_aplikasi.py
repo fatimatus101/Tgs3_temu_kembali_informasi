@@ -10,7 +10,7 @@ import time
 from playwright.sync_api import sync_playwright
 
 # GANTI dengan alamat aplikasimu setelah di-deploy ke Streamlit Community Cloud.
-URL = os.environ.get("APP_URL", "https://GANTI-DENGAN-NAMA-APPMU.streamlit.app/")
+URL = os.environ.get("APP_URL", "https://berita-teknologi.streamlit.app/")
 JUDUL = "Temu Berita Teknologi"  # teks heading di app.py; dipakai sebagai tanda aplikasi sudah tampil
 BATAS = 12 * 60  # detik; server yang baru bangun perlu mengunduh model
 
