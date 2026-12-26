@@ -4,13 +4,13 @@
 
 **Semantic Search dan Hybrid Search pada Korpus Berita Teknologi detikINET**
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-18181B?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Python-3.12%2B-18181B?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-Prototipe%20Web-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![Model](https://img.shields.io/badge/Model-multilingual--e5--small-6D28D9?style=flat-square)](https://huggingface.co/intfloat/multilingual-e5-small)
 [![Korpus](https://img.shields.io/badge/Korpus-103%20Artikel-1D4ED8?style=flat-square)](https://inet.detik.com)
 [![Demo Web](https://img.shields.io/badge/Demo%20Web-Online-0D0D0D?style=flat-square)](https://berita-teknologi.streamlit.app)
 
-[Demo](https://berita-teknologi.streamlit.app) · [Notebook Colab](https://colab.research.google.com/drive/1syaF8ehzgKO4o50Kf65MdBADEuYQgxlg?usp=sharing) · [Ringkasan](#ringkasan) · [Pratinjau Antarmuka](#pratinjau-antarmuka) · [Evaluasi & Grafik](#evaluasi--grafik) · [Struktur Proyek](#struktur-proyek) · [Cara Menjalankan](#cara-menjalankan)
+[Demo](https://berita-teknologi.streamlit.app) · [Ringkasan](#ringkasan) · [Pratinjau Antarmuka](#pratinjau-antarmuka) · [Evaluasi & Grafik](#evaluasi--grafik) · [Struktur Proyek](#struktur-proyek) · [Cara Menjalankan](#cara-menjalankan)
 
 </div>
 
@@ -149,9 +149,7 @@ python run_semantic.py --stub                # uji alur tanpa model (bukan untuk
 ```
 
 ### Notebook Google Colab
-Buka notebook langsung di Colab: **https://colab.research.google.com/drive/1syaF8ehzgKO4o50Kf65MdBADEuYQgxlg?usp=sharing**
-
-Berkas yang sama ada di repo ini: [`Tugas3_IR_Semantic_Search_dan_Hybrid_Search.ipynb`](Tugas3_IR_Semantic_Search_dan_Hybrid_Search.ipynb). Di Colab, pilih **Runtime → Run all**, lalu unggah `dataset_crawling_ir.csv` dan `queries.csv` saat diminta. Notebook menjalankan prapemrosesan, keempat metode, evaluasi, dan dua grafik.
+Notebook ada di repo ini: [`Tugas3_IR_Semantic_Search_dan_Hybrid_Search.ipynb`](Tugas3_IR_Semantic_Search_dan_Hybrid_Search.ipynb). Di Colab, pilih **Runtime → Run all**, lalu unggah `dataset_crawling_ir.csv` dan `queries.csv` saat diminta. Notebook menjalankan prapemrosesan, keempat metode, evaluasi, dan dua grafik.
 
 ---
 
@@ -168,4 +166,3 @@ Berkas yang sama ada di repo ini: [`Tugas3_IR_Semantic_Search_dan_Hybrid_Search.
 - **Versi pustaka (run Colab):** sentence-transformers 5.7.0, torch 2.14.1 (CPU), Sastrawi 1.0.1, numpy 2.4.6, pandas 2.2.3.
 
 ---
-
