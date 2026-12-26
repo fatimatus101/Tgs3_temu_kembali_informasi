@@ -9,9 +9,8 @@ import time
 
 from playwright.sync_api import sync_playwright
 
-# GANTI dengan alamat aplikasimu setelah di-deploy ke Streamlit Community Cloud.
 URL = os.environ.get("APP_URL", "https://berita-teknologi.streamlit.app/")
-JUDUL = "Temu Berita Teknologi"  # teks heading di app.py; dipakai sebagai tanda aplikasi sudah tampil
+PENANDA = "Pengaturan pencarian"  # teks di halaman Cari (app.py); tampil berarti aplikasi sudah hidup
 BATAS = 12 * 60  # detik; server yang baru bangun perlu mengunduh model
 
 with sync_playwright() as p:
@@ -25,8 +24,7 @@ with sync_playwright() as p:
             print("Aplikasi tidur, dibangunkan.", flush=True)
             tombol.first.click()
         page.wait_for_timeout(5000)
-        aktif = any(frame.get_by_role("heading", name=JUDUL).count()
-                    for frame in page.frames)
+        aktif = any(frame.get_by_text(PENANDA).count() for frame in page.frames)
     print(f"{'Aplikasi aktif' if aktif else 'Aplikasi tidak terbuka'} setelah {time.time() - mulai:.0f} detik.")
     browser.close()
 sys.exit(not aktif)
