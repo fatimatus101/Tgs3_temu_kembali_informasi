@@ -87,8 +87,6 @@ Model pembanding `paraphrase-multilingual-MiniLM-L12-v2` juga diuji pada query d
 
 e5-small menaikkan MAP Semantic dan Hybrid secara keseluruhan, tetapi MAP Semantic pada query parafrase justru lebih rendah daripada MiniLM. Perbedaan ini berasal dari satu kali run pada 22 query yang sama, jadi belum bisa disimpulkan model mana yang lebih baik secara umum. Aplikasi memakai e5-small.
 
-> **Catatan:** label relevansi query parafrase (`Q15-Q22`) disusun dengan bantuan AI dan belum ditinjau oleh penilai kedua. Kriteria tiap query ada di kolom `kriteria_relevansi` pada `evaluation/queries.csv`.
-
 ---
 
 ## Struktur Proyek
