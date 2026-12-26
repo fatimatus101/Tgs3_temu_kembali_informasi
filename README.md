@@ -4,7 +4,7 @@
 
 **Semantic Search dan Hybrid Search pada Korpus Berita Teknologi detikINET**
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-18181B?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Python-3.12%2B-18181B?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-Prototipe%20Web-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![Model](https://img.shields.io/badge/Model-multilingual--e5--small-6D28D9?style=flat-square)](https://huggingface.co/intfloat/multilingual-e5-small)
 [![Korpus](https://img.shields.io/badge/Korpus-103%20Artikel-1D4ED8?style=flat-square)](https://inet.detik.com)
