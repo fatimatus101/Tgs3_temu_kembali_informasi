@@ -1,0 +1,23 @@
+query_id,query,tipe,relevant_doc_ids,kriteria_relevansi
+Q1,telkomsel 5g,leksikal,D1;D12;D40;D41;D42;D43;D45;D46;D50;D51;D57;D58;D79,Artikel yang topik utamanya jaringan/layanan Telkomsel 5G
+Q2,kuota internet tidak hangus,leksikal,D52;D54;D55;D56,Artikel tentang aturan perlindungan sisa kuota (kuota tidak hangus/rollover) dan tanggapan Komdigi/operator
+Q3,malware curi password,leksikal,D85;D96;D98,Artikel tentang malware/spyware yang mencuri data atau kata sandi pengguna
+Q4,penipuan digital aplikasi palsu,leksikal,D86;D87;D94,"Artikel tentang modus penipuan digital (aplikasi palsu, deepfake/AI scam, kontak palsu)"
+Q5,samsung ponsel lipat,leksikal,D10;D11;D24;D69,Artikel tentang ponsel layar lipat Samsung (Galaxy Z Flip/Fold)
+Q6,harga ram naik,leksikal,D35;D73;D74;D76,Artikel tentang kenaikan harga RAM/memori dan dampaknya pada perangkat
+Q7,data center ai,leksikal,D13;D32;D39,Artikel yang topik utamanya data center (listrik; investasi; konektivitas)
+Q8,produk smart home apple,leksikal,D2;D7;D63;D64,Artikel peluncuran perangkat smart home Apple (HomeView; HomePod mini; Apple TV)
+Q9,laptop kreator performa,leksikal,D9;D21;D59;D77,Artikel produk atau tips laptop berperforma tinggi untuk kerja kreatif
+Q10,keamanan agentic ai,leksikal,D92;D102,Artikel tentang risiko dan prinsip keamanan AI agentic
+Q11,startup nextdev telkomsel,leksikal,D47;D48;D49,Artikel tentang program inkubasi startup NextDev Telkomsel
+Q12,serangan siber ransomware,leksikal,D82;D83;D84;D93;D100;D101,Artikel tentang serangan siber terhadap organisasi (ransomware; peretasan; layanan deteksi)
+Q13,iphone duo,leksikal,D60;D61,Artikel tentang iPhone lipat pertama Apple (iPhone Duo)
+Q14,coloros 17,leksikal,D65;D66,Artikel tentang sistem operasi Oppo ColorOS 17
+Q15,tarif langganan internet di rumah dianggap terlalu mahal,parafrase,D4,Artikel tentang biaya internet rumah (fixed broadband) dan rencana penurunan tarif
+Q16,sisa paket data tidak boleh hilang saat masa aktif habis,parafrase,D52;D54;D55;D56,"Artikel tentang aturan perlindungan sisa kuota (tidak hangus, rollover)"
+Q17,ponsel yang layarnya bisa dilipat,parafrase,D10;D11;D24;D60;D61,"Artikel tentang ponsel layar lipat (Samsung Galaxy Z, iPhone Duo)"
+Q18,modus penipuan online yang mengelabui korban,parafrase,D86;D87;D94,"Artikel tentang modus penipuan digital (aplikasi palsu, deepfake, kontak palsu)"
+Q19,kecerdasan buatan dimanfaatkan penjahat untuk menyerang komputer,parafrase,D83;D84;D100;D101,Artikel tentang AI yang dipakai untuk melancarkan serangan siber
+Q20,komponen memori makin mahal,parafrase,D35;D73;D74;D76,Artikel tentang kenaikan harga RAM/memori dan dampaknya
+Q21,gelang atau jam pintar untuk olahraga dan kesehatan,parafrase,D3;D20;D23;D70,Artikel tentang wearable/jam pintar/fitness tracker
+Q22,alat elektronik rumah tangga dari Apple yang terhubung internet,parafrase,D2;D7;D63;D64,Artikel peluncuran perangkat smart home Apple

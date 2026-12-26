@@ -1,0 +1,89 @@
+metode,query_id,tipe,P@5,R@5,RR,AP
+TF-IDF,Q1,leksikal,1.0,0.38461538461538464,1.0,1.0
+TF-IDF,Q2,leksikal,0.8,1.0,1.0,1.0
+TF-IDF,Q3,leksikal,0.6,1.0,1.0,1.0
+TF-IDF,Q4,leksikal,0.6,1.0,1.0,1.0
+TF-IDF,Q5,leksikal,0.8,1.0,1.0,0.8875
+TF-IDF,Q6,leksikal,0.6,0.75,1.0,0.8303571428571428
+TF-IDF,Q7,leksikal,0.6,1.0,1.0,0.9166666666666666
+TF-IDF,Q8,leksikal,0.6,0.75,1.0,0.8611111111111112
+TF-IDF,Q9,leksikal,0.8,1.0,1.0,0.95
+TF-IDF,Q10,leksikal,0.4,1.0,1.0,1.0
+TF-IDF,Q11,leksikal,0.6,1.0,1.0,1.0
+TF-IDF,Q12,leksikal,0.8,0.6666666666666666,1.0,0.9484126984126983
+TF-IDF,Q13,leksikal,0.4,1.0,1.0,1.0
+TF-IDF,Q14,leksikal,0.4,1.0,1.0,1.0
+TF-IDF,Q15,parafrase,0.2,1.0,0.5,0.5
+TF-IDF,Q16,parafrase,0.8,1.0,1.0,1.0
+TF-IDF,Q17,parafrase,1.0,1.0,1.0,1.0
+TF-IDF,Q18,parafrase,0.6,1.0,1.0,1.0
+TF-IDF,Q19,parafrase,0.6,0.75,0.5,0.6458333333333333
+TF-IDF,Q20,parafrase,0.8,1.0,1.0,0.95
+TF-IDF,Q21,parafrase,0.8,1.0,1.0,1.0
+TF-IDF,Q22,parafrase,0.6,0.75,1.0,0.8928571428571428
+BM25,Q1,leksikal,1.0,0.38461538461538464,1.0,1.0
+BM25,Q2,leksikal,0.8,1.0,1.0,1.0
+BM25,Q3,leksikal,0.6,1.0,1.0,1.0
+BM25,Q4,leksikal,0.6,1.0,1.0,1.0
+BM25,Q5,leksikal,0.6,0.75,1.0,0.9166666666666666
+BM25,Q6,leksikal,0.6,0.75,1.0,0.8928571428571428
+BM25,Q7,leksikal,0.6,1.0,1.0,1.0
+BM25,Q8,leksikal,0.6,0.75,1.0,0.8611111111111112
+BM25,Q9,leksikal,0.8,1.0,1.0,1.0
+BM25,Q10,leksikal,0.4,1.0,1.0,1.0
+BM25,Q11,leksikal,0.6,1.0,1.0,1.0
+BM25,Q12,leksikal,1.0,0.8333333333333334,1.0,1.0
+BM25,Q13,leksikal,0.4,1.0,1.0,1.0
+BM25,Q14,leksikal,0.4,1.0,1.0,1.0
+BM25,Q15,parafrase,0.2,1.0,1.0,1.0
+BM25,Q16,parafrase,0.8,1.0,1.0,1.0
+BM25,Q17,parafrase,1.0,1.0,1.0,1.0
+BM25,Q18,parafrase,0.6,1.0,1.0,1.0
+BM25,Q19,parafrase,0.4,0.5,1.0,0.5909090909090908
+BM25,Q20,parafrase,0.6,0.75,1.0,0.8928571428571428
+BM25,Q21,parafrase,0.8,1.0,1.0,1.0
+BM25,Q22,parafrase,0.6,0.75,1.0,0.8928571428571428
+Semantic,Q1,leksikal,1.0,0.38461538461538464,1.0,1.0
+Semantic,Q2,leksikal,0.6,0.75,1.0,0.875
+Semantic,Q3,leksikal,0.4,0.6666666666666666,1.0,0.8333333333333334
+Semantic,Q4,leksikal,0.6,1.0,1.0,0.8055555555555555
+Semantic,Q5,leksikal,0.8,1.0,1.0,0.95
+Semantic,Q6,leksikal,0.6,0.75,1.0,0.875
+Semantic,Q7,leksikal,0.6,1.0,1.0,1.0
+Semantic,Q8,leksikal,0.6,0.75,1.0,0.9166666666666666
+Semantic,Q9,leksikal,0.8,1.0,1.0,1.0
+Semantic,Q10,leksikal,0.4,1.0,1.0,1.0
+Semantic,Q11,leksikal,0.6,1.0,1.0,1.0
+Semantic,Q12,leksikal,0.8,0.6666666666666666,1.0,0.7785575048732943
+Semantic,Q13,leksikal,0.4,1.0,1.0,1.0
+Semantic,Q14,leksikal,0.4,1.0,1.0,1.0
+Semantic,Q15,parafrase,0.2,1.0,1.0,1.0
+Semantic,Q16,parafrase,0.4,0.5,0.25,0.3140151515151515
+Semantic,Q17,parafrase,0.8,0.8,1.0,0.9428571428571428
+Semantic,Q18,parafrase,0.6,1.0,1.0,0.8666666666666667
+Semantic,Q19,parafrase,0.4,0.5,1.0,0.6704545454545454
+Semantic,Q20,parafrase,0.6,0.75,1.0,0.7708333333333333
+Semantic,Q21,parafrase,0.8,1.0,1.0,0.95
+Semantic,Q22,parafrase,0.8,1.0,1.0,1.0
+Hybrid (BM25+Semantic),Q1,leksikal,1.0,0.38461538461538464,1.0,1.0
+Hybrid (BM25+Semantic),Q2,leksikal,0.6,0.75,1.0,0.9166666666666666
+Hybrid (BM25+Semantic),Q3,leksikal,0.6,1.0,1.0,1.0
+Hybrid (BM25+Semantic),Q4,leksikal,0.6,1.0,1.0,1.0
+Hybrid (BM25+Semantic),Q5,leksikal,0.8,1.0,1.0,0.95
+Hybrid (BM25+Semantic),Q6,leksikal,0.8,1.0,1.0,0.95
+Hybrid (BM25+Semantic),Q7,leksikal,0.6,1.0,1.0,1.0
+Hybrid (BM25+Semantic),Q8,leksikal,0.8,1.0,1.0,1.0
+Hybrid (BM25+Semantic),Q9,leksikal,0.8,1.0,1.0,1.0
+Hybrid (BM25+Semantic),Q10,leksikal,0.4,1.0,1.0,1.0
+Hybrid (BM25+Semantic),Q11,leksikal,0.6,1.0,1.0,1.0
+Hybrid (BM25+Semantic),Q12,leksikal,0.8,0.6666666666666666,1.0,0.8964646464646465
+Hybrid (BM25+Semantic),Q13,leksikal,0.4,1.0,1.0,1.0
+Hybrid (BM25+Semantic),Q14,leksikal,0.4,1.0,1.0,1.0
+Hybrid (BM25+Semantic),Q15,parafrase,0.2,1.0,1.0,1.0
+Hybrid (BM25+Semantic),Q16,parafrase,0.6,0.75,1.0,0.8541666666666666
+Hybrid (BM25+Semantic),Q17,parafrase,1.0,1.0,1.0,1.0
+Hybrid (BM25+Semantic),Q18,parafrase,0.6,1.0,1.0,1.0
+Hybrid (BM25+Semantic),Q19,parafrase,0.6,0.75,1.0,0.740909090909091
+Hybrid (BM25+Semantic),Q20,parafrase,0.8,1.0,1.0,1.0
+Hybrid (BM25+Semantic),Q21,parafrase,0.8,1.0,1.0,1.0
+Hybrid (BM25+Semantic),Q22,parafrase,0.8,1.0,1.0,1.0

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+index/*.npz
+output/*stub*
+.env
+.streamlit/secrets.toml
+.DS_Store

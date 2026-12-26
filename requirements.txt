@@ -1,0 +1,6 @@
+pandas
+numpy
+scikit-learn
+Sastrawi==1.0.1
+sentence-transformers
+streamlit
